@@ -31,3 +31,8 @@ npm run dev                  # http://localhost:3000
 ## اللغات / Languages
 - العربية على الرابط الأساسي (`/product/67`) والإنجليزية تحت `/en` (`/en/product/67`)، مع زر تبديل اللغة في الشريط العلوي.
 - النصوص في `lib/i18n.ts`. أسماء المنتجات والأقسام بالإنجليزية تأتي من النظام (الترجمة الإنجليزية في لوحة التحكم)، وخيارات المنتج (الوزن، التقطيع، التغليف) تُترجم للعرض فقط من جدول `OPTION_EN` لأنها تُرسل للنظام بالعربية.
+
+## النشر على Hostinger (تطبيق Node.js)
+يحتاج خطة Business أو Cloud (فيها Node.js Web Apps) أو VPS.
+- Framework: Next.js · Node 20 أو أحدث · Build: `npm run build` · Start: `npm start`
+- متغيرات البيئة: `API_BASE_URL=https://poszabayeh.com` و `SITE_URL=https://zabayeah.com` (و`SHOP_CATEGORY_IDS` اختياري)
